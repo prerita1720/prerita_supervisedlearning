@@ -1,0 +1,80 @@
+{
+  "best_model": "Poly(2) + Lasso",
+  "features": [
+    "area_sqft",
+    "bedrooms",
+    "bathrooms",
+    "location_score",
+    "property_age",
+    "distance_city_km",
+    "near_school",
+    "near_metro",
+    "crime_rate_index"
+  ],
+  "target": "house_price_lakh",
+  "feature_ranges": {
+    "area_sqft": [
+      500.0,
+      3776.0,
+      1700.5
+    ],
+    "bedrooms": [
+      1.0,
+      7.0,
+      3.0
+    ],
+    "bathrooms": [
+      1.0,
+      6.0,
+      3.0
+    ],
+    "location_score": [
+      1.0,
+      10.0,
+      6.5
+    ],
+    "property_age": [
+      1.0,
+      80.0,
+      20.0
+    ],
+    "distance_city_km": [
+      1.0,
+      38.7,
+      13.0
+    ],
+    "near_school": [
+      0.0,
+      1.0,
+      1.0
+    ],
+    "near_metro": [
+      0.0,
+      1.0,
+      0.0
+    ],
+    "crime_rate_index": [
+      0.5,
+      12.0,
+      4.22
+    ]
+  },
+  "test_metrics": {
+    "Test RMSE": 22.178420290430164,
+    "Test MAE": 16.07070841348483,
+    "Test R2": 0.9389232889492026,
+    "CV RMSE": 21.902410750023485
+  },
+  "feature_importance": {
+    "area_sqft": 0.6132797335637111,
+    "bedrooms": 0.1342203808537252,
+    "bathrooms": 0.017103435307906537,
+    "location_score": 0.1944186928849737,
+    "property_age": 0.010143045089412316,
+    "distance_city_km": 0.021570908515162388,
+    "near_school": 0.0011289446448391725,
+    "near_metro": 0.0012889683645748852,
+    "crime_rate_index": 0.006845890775694547
+  },
+  "sklearn_version": "1.10.0"
+}
