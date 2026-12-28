@@ -122,8 +122,8 @@ X = df.drop(columns=['student_id','course_start_date','completion_status','final
 ---
 
 ## 🗳️ Part E: Voting & Stacking
+<img width="1200" height="300" alt="part_e" src="https://github.com/user-attachments/assets/d9f175b4-9b31-4a0d-8e6a-4c95a3eb4a88" />
 
-<img src="images/part_e.svg" width="100%"/>
 
 | Model | Accuracy | ROC-AUC |
 |---|---|---|
@@ -137,7 +137,8 @@ X = df.drop(columns=['student_id','course_start_date','completion_status','final
 
 ## 📊 Part F: Evaluation & Comparison
 
-<img src="images/part_f.svg" width="100%"/>
+<img width="1200" height="300" alt="part_f" src="https://github.com/user-attachments/assets/a1575935-62f4-4e1b-9b31-c577a22b335a" />
+
 
 <img src="images/model_comparison.png" width="100%"/>
 
