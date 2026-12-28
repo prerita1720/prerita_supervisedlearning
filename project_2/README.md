@@ -4,8 +4,7 @@ Robust house-price regression pipeline built for a real-estate analytics company
 
 | | |
 |---|---|
-| 🌐 **Live Streamlit app** | `<PASTE YOUR STREAMLIT URL HERE>` |
-| 🎥 **Video explanation (5–10 min)** | `<PASTE YOUR GOOGLE-DRIVE / YOUTUBE-UNLISTED LINK HERE>` |
+
 | 📓 **Notebook** | [`House_Price_Advanced_Regression.ipynb`](House_Price_Advanced_Regression.ipynb) (HTML copy: [`docs/notebook.html`](docs/notebook.html)) |
 | 📄 **Theory PDF** | [`docs/Theory_Concepts_Advanced_Regression.pdf`](docs/Theory_Concepts_Advanced_Regression.pdf) |
 | 🧾 **Final report** | [`REPORT.md`](REPORT.md) |
