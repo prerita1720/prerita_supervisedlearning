@@ -1,6 +1,6 @@
 # 🎓 Smart Outcome Predictor
 
-<img src="images/banner_main.svg" width="100%"/>
+<img src="images/correlation.png" width="100%"/>
 
 ---
 
