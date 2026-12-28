@@ -1,210 +1,99 @@
+<p align="center"><img src="assets/sorting_header.svg" alt="Message Intelligence System" width="100%"/></p>
+
 <p align="center">
-  <img src="assets/sorting_header.svg" alt="Message Intelligence System" width="100%" />
+  <a href="https://message-intelligence-system-by-master.streamlit.app"><b>🚀 OPEN THE LIVE APP</b></a> ·
+  <a href="https://drive.google.com/file/d/1nS4-JRpopKFmcWSF5RanofXykTJKVV1x/view?usp=drive_link"><b>🎥 WATCH THE PROJECT VIDEO</b></a>
 </p>
 
 <p align="center">
-  <a href="https://message-intelligence-system-by-master.streamlit.app"><b>🚀 &nbsp;OPEN THE LIVE APP</b></a>
-  &nbsp;&nbsp;·&nbsp;&nbsp;
-  <a href="https://drive.google.com/file/d/1nS4-JRpopKFmcWSF5RanofXykTJKVV1x/view?usp=drive_link"><b>🎥 &nbsp;WATCH THE PROJECT VIDEO</b></a>
-</p>
-
-<p align="center">
-  <img src="https://img.shields.io/badge/Python-3776AB?style=for-the-badge&logo=python&logoColor=white" />
-  <img src="https://img.shields.io/badge/scikit--learn-F7931E?style=for-the-badge&logo=scikitlearn&logoColor=white" />
-  <img src="https://img.shields.io/badge/Streamlit-FF4B4B?style=for-the-badge&logo=streamlit&logoColor=white" />
-  <img src="https://img.shields.io/badge/Jupyter-F37626?style=for-the-badge&logo=jupyter&logoColor=white" />
+  <img src="https://img.shields.io/badge/Python-3776AB?style=for-the-badge&logo=python&logoColor=white"/>
+  <img src="https://img.shields.io/badge/scikit--learn-F7931E?style=for-the-badge&logo=scikitlearn&logoColor=white"/>
+  <img src="https://img.shields.io/badge/Streamlit-FF4B4B?style=for-the-badge&logo=streamlit&logoColor=white"/>
 </p>
 
 ---
 
 ## 📮 SORTING OFFICE AT A GLANCE
 
-```text
-┌────────────────────────────────────────────────────────┐
-│   📩  MESSAGE INTELLIGENCE SYSTEM                      │
-├────────────────────────────────────────────────────────┤
-│   Job       :  Classify messages as Spam or Ham        │
-│   Input     :  12 numerical features                   │
-│   Output    :  Spam (1)   |   Ham / Legitimate (0)     │
-│   Sorters   :  KNN · SVC · Gaussian Naive Bayes        │
-│   Interface :  Streamlit web app                       │
-└────────────────────────────────────────────────────────┘
-```
-
----
-
-## 🥓 SPAM vs HAM: WHAT'S THE DIFFERENCE?
-
-| | 🚫 SPAM (1) | ✅ HAM (0) |
-|---|---|---|
-| Meaning | Unwanted or junk message | Normal, legitimate message |
-| Example | "You won a prize! Click this link now" | "Are we meeting at 5 pm?" |
-
----
-
-## 🎯 THE MISSION
-
-Compare **distance-based**, **margin-based** and **probabilistic** classification approaches for message spam detection, and let the user pick the model inside an interactive app.
-
----
-
-## 🤖 THE THREE SORTERS
-
-| Sorter | Approach | How it decides |
-|---|---|---|
-| 🏘️ **KNN** | Distance-based | Predicts using nearby training examples |
-| 🛡️ **SVC (SVM)** | Margin-based | Separates classes using a decision boundary |
-| 🎲 **Gaussian Naive Bayes** | Probabilistic | Predicts using class probabilities and the Naive Bayes assumption |
-
----
-
-## 🔎 THE INSPECTION CHECKLIST (12 Input Features)
-
-| # | Feature | Inspection area |
-|:-:|---|---|
-| 1 | `message_length` | ✉️ Message content |
-| 2 | `word_count` | ✉️ Message content |
-| 3 | `num_urls` | ✉️ Message content |
-| 4 | `num_digits` | ✉️ Message content |
-| 5 | `num_special_chars` | ✉️ Message content |
-| 6 | `spam_keyword_score` | 🏷️ Keyword signals |
-| 7 | `legit_keyword_score` | 🏷️ Keyword signals |
-| 8 | `sender_activity_score` | 👤 Sender behaviour |
-| 9 | `sender_account_age_days` | 👤 Sender behaviour |
-| 10 | `messages_sent_last_24h` | 👤 Sender behaviour |
-| 11 | `hour_of_day` | 🕐 Timing |
-| 12 | `day_of_week` | 🕐 Timing |
-
-> ⚠️ The app expects these values **in this exact order and format** used during model training.
-
----
+| | |
+|---|---|
+| 📩 Job | Classify messages as Spam or Ham |
+| 📦 Dataset | 5200 messages, about 18.7% spam |
+| 🧠 Sorters | KNN (K=1) · SVM · Gaussian Naive Bayes |
+| 🏷️ Output | 🚫 Spam (1) · ✅ Ham / Legitimate (0) |
 
 ## 🛤️ THE JOURNEY OF A MESSAGE
 
 ```mermaid
 flowchart LR
-    A[📩 Message arrives] --> B[🔢 12 features entered]
-    B --> C{🧠 KNN / SVC / NB}
-    C -->|0| D[✅ HAM: Inbox]
-    C -->|1| E[🚫 SPAM: Blocked]
+    A[📩 Message] --> B[🔢 Feature extraction] --> C[🧹 Median fill + scaling] --> D{🧠 Models}
+    D -->|0| E[✅ HAM]
+    D -->|1| F[🚫 SPAM]
 ```
 
----
+## 🔎 INSPECTION CHECKLIST
 
-## ✨ WHAT YOU CAN DO
-
-- 🎛️ Select KNN, SVC, or Naive Bayes from the sidebar
-- ⌨️ Enter message and sender-behaviour features through a Streamlit form
-- 🔮 Predict whether the message is Spam or Ham
-- 🏋️ Train and save models using a Jupyter Notebook
-- 📏 Evaluate classifiers with accuracy, precision, recall, and F1-score
-
----
-
-## 📏 QUALITY CONTROL (Evaluation)
-
-Compare the models using:
-
-`Accuracy` · `Precision` · `Recall` · `F1-score` · `Confusion matrix` *(if generated in the notebook)*
-
-📁 Model comparison scores are saved in `outputs/model_scores.csv`.
-
-For a spam detector, always review precision and recall alongside accuracy:
-
-| Mistake | What happens |
+| Area | Features |
 |---|---|
-| ❌ **False positive** | A legitimate message gets hidden |
-| ❌ **False negative** | Spam slips through |
+| ✉️ Content | `message_length`, `word_count`, `num_urls`, `num_digits`, `num_special_chars` |
+| 🏷️ Keywords | `spam_keyword_score`, `legit_keyword_score` |
+| 👤 Sender | `sender_activity_score`, `sender_account_age_days`, `messages_sent_last_24h` |
+| 🕐 Timing | `hour_of_day`, `day_of_week`, `is_night` |
 
----
+## ✨ APP FEATURES
 
-## 🗂️ OFFICE LAYOUT (Project Structure)
+- 🔍 Type a message and compare all models side by side
+- 🎲 See the Naive Bayes spam probability
+- 📈 Compare accuracy, precision, recall and F1
+- 📊 Explore dataset insights
 
-```text
-📦 Message-Intelligence-System/
- ├─ 📁 assets/              README header image
- │   └─ 🎞️ sorting_header.svg
- ├─ 📁 data/                Dataset
- ├─ 📁 model/               Saved classifiers
- │   ├─ 🧠 best_knn.pkl
- │   ├─ 🧠 best_svm.pkl
- │   └─ 🧠 best_nb.pkl
- ├─ 📁 notebook/
- │   └─ 📓 training.ipynb   Training and evaluation
- ├─ 📁 outputs/
- │   └─ 📊 model_scores.csv Model comparison scores
- ├─ 📄 .gitignore
- ├─ 📄 app.py               Streamlit app
- ├─ 📄 requirements.txt
- └─ 📄 README.md
-```
+## 🏆 RESULTS (test set, 80/20 stratified split)
 
-> Keep the saved model filenames and the paths in the app consistent. The model files must be in the `model/` directory before launching the app.
+| Model | Result |
+|---|---|
+| SVM (Linear, RBF, Poly) | 100% on all four metrics |
+| Gaussian Naive Bayes | 100% on all four metrics |
+| KNN (K=1) | 1 misclassification |
 
----
+**Recommendation:** Linear SVM (accurate and explainable).
 
-## ⚙️ OPEN THE OFFICE (Installation & Setup)
+> ⚠️ This dataset separates very cleanly, so real-world performance will be lower.
 
-**1️⃣ Clone the repository**
+## 📸 GALLERY
 
-```bash
-git clone YOUR_GITHUB_REPOSITORY_URL
-cd YOUR_PROJECT_FOLDER
-```
+![Classes](screenshots/01_class_distribution.png)
+![Correlation](screenshots/02_correlation.png)
+![Features](screenshots/03_feature_distributions.png)
+![KNN](screenshots/04_knn_k_vs_f1.png)
+![SVM weights](screenshots/05_svm_weights.png)
+![SVM margin](screenshots/06_svm_margin.png)
+![Comparison](screenshots/07_model_comparison.png)
+![Confusion matrices](screenshots/08_confusion_matrices.png)
+![Precision and recall](screenshots/09_precision_recall.png)
 
-**2️⃣ Create and activate a virtual environment** *(recommended)*
+## ⚙️ OPEN THE OFFICE
 
 ```bash
-# Windows
-python -m venv .venv
-.venv\Scripts\activate
-
-# macOS / Linux
-python3 -m venv .venv
-source .venv/bin/activate
-```
-
-**3️⃣ Install dependencies**
-
-```bash
-python -m pip install --upgrade pip
 pip install -r requirements.txt
-```
-
-**4️⃣ Check the model files**
-
-Make sure `model/` contains `best_knn.pkl`, `best_svm.pkl` and `best_nb.pkl`. The app loads them at startup.
-
-**5️⃣ Run the app** *(from the project root, where `model/` lives)*
-
-```bash
 streamlit run app.py
 ```
 
-Streamlit will show a local URL, usually `http://localhost:8501`.
+Notebook: `jupyter notebook Message_Intelligence.ipynb`
+
+## 🗂️ OFFICE LAYOUT
+
+```text
+├── assets/sorting_header.svg
+├── data/
+├── screenshots/
+├── Message_Intelligence.ipynb
+├── Theory_Concepts.pdf
+├── app.py
+├── requirements.txt
+└── README.md
+```
 
 ---
 
-## 🏋️ TRAINING NOTEBOOK
-
-Open `notebook/training.ipynb` in Jupyter Notebook or VS Code and run the cells in order to prepare data, train and evaluate the classifiers, and save the model files. Update the dataset paths in the notebook to match your local setup.
-
----
-
-## 🧰 TOOLBOX
-
-`Python` · `Pandas` · `NumPy` · `Scikit-learn` · `Matplotlib` · `Seaborn` · `Joblib` · `Streamlit` · `Jupyter Notebook`
-
----
-
-## 📝 HOUSE RULES
-
-- Use the **same preprocessing** during training and prediction. If preprocessing is part of a saved scikit-learn pipeline, save and load the complete pipeline.
-- Do not commit private data or secrets to the public repository.
-
----
-
-<p align="center">
-  <b>👤 prerita/b><br>
-  
-</p>
+<h2 align="center">👨‍💻 Made with ❤️ by Prerita Morashiya</h2>
+<p align="center"><a href="https://github.com/mayurofficial-tech">github.com/mayurofficial-tech</a></p>
