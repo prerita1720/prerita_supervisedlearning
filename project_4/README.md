@@ -1,11 +1,9 @@
-<p align="center"><img width="1000" height="500" alt="sorting_header" src="https://github.com/user-attachments/assets/088aefa2-35bc-4ed1-adcd-35345589d35c" />
+<p align="center"><img width="1200" height="700" alt="sorting_header" src="https://github.com/user-attachments/assets/088aefa2-35bc-4ed1-adcd-35345589d35c" />
 </p>
-
 <p align="center">
   <a href="https://message-intelligence-system-by-master.streamlit.app"><b>🚀 OPEN THE LIVE APP</b></a> ·
   <a href="https://drive.google.com/file/d/1nS4-JRpopKFmcWSF5RanofXykTJKVV1x/view?usp=drive_link"><b>🎥 WATCH THE PROJECT VIDEO</b></a>
 </p>
-
 <p align="center">
   <img src="https://img.shields.io/badge/Python-3776AB?style=for-the-badge&logo=python&logoColor=white"/>
   <img src="https://img.shields.io/badge/scikit--learn-F7931E?style=for-the-badge&logo=scikitlearn&logoColor=white"/>
