@@ -1,6 +1,7 @@
 # 🎓 Smart Outcome Predictor
 
-<img src="images/correlation.png" width="100%"/>
+<img width="900" height="420" alt="banner" src="https://github.com/user-attachments/assets/8704d72a-ed55-4a23-bf17-78e45f186031" />
+
 
 ---
 
