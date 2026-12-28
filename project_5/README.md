@@ -80,7 +80,7 @@ An EdTech platform has data on **5,200 students** and finds that single models g
 
 ## 🧪 Part B: Dataset Understanding & Preparation
 
-<img src="images/part_b.svg" width="100%"/>
+<img width="1200" height="300" alt="part_b" src="https://github.com/user-attachments/assets/a44d99b2-51ff-4778-a4f9-95e4d14e864d" />
 
 ```python
 X = df.drop(columns=['student_id','course_start_date','completion_status','final_score'])
