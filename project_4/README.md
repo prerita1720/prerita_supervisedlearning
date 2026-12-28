@@ -62,7 +62,8 @@ flowchart LR
 
 [Class distribution]<img width="704" height="528" alt="01_class_distribution" src="https://github.com/user-attachments/assets/a3d40ca9-f80e-4f2f-b661-2b69bcead50e" />
 
-![Correlation](screenshots/02_correlation.png)
+![Correlation]<img width="1210" height="880" alt="02_correlation" src="https://github.com/user-attachments/assets/5128ecd3-a4f5-4c8c-9971-a1a903af0411" />
+
 ![Features](screenshots/03_feature_distributions.png)
 ![KNN](screenshots/04_knn_k_vs_f1.png)
 ![SVM weights](screenshots/05_svm_weights.png)
