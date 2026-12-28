@@ -1,4 +1,5 @@
-<p align="center"><img src="assets/sorting_header.svg" alt="Message Intelligence System" width="100%"/></p>
+<p align="center"><img width="300" height="100" alt="sorting_header" src="https://github.com/user-attachments/assets/088aefa2-35bc-4ed1-adcd-35345589d35c" />
+</p>
 
 <p align="center">
   <a href="https://message-intelligence-system-by-master.streamlit.app"><b>🚀 OPEN THE LIVE APP</b></a> ·
