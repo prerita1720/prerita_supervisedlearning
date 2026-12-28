@@ -16,7 +16,7 @@ RS = 42
 
 @st.cache_resource(show_spinner="Training stacking models (about a minute, first run only)...")
 def train():
-    df = pd.read_excel(Path(__file__).parent / "data" / "student_data.xlsx")
+    df = pd.read_excel(Path(__file__).parent  / "student_data.xlsx")
     X = df.drop(columns=["student_id", "course_start_date", "completion_status", "final_score"])
     cat = X.select_dtypes(exclude="number").columns.tolist()
     num = [c for c in X if c not in cat]
