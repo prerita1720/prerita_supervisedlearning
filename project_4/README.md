@@ -205,6 +205,6 @@ Open `notebook/training.ipynb` in Jupyter Notebook or VS Code and run the cells 
 ---
 
 <p align="center">
-  <b>👤 Mayur Makwana</b><br>
-  <a href="https://github.com/mayurofficial-tech">github.com/mayurofficial-tech</a>
+  <b>👤 prerita/b><br>
+  
 </p>
