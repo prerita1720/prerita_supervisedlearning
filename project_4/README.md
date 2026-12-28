@@ -1,4 +1,4 @@
-<p align="center"><img width="500" height="1000" alt="sorting_header" src="https://github.com/user-attachments/assets/088aefa2-35bc-4ed1-adcd-35345589d35c" />
+<p align="center"><img width="1000" height="500" alt="sorting_header" src="https://github.com/user-attachments/assets/088aefa2-35bc-4ed1-adcd-35345589d35c" />
 </p>
 
 <p align="center">
