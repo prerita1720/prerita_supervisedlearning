@@ -85,6 +85,7 @@ An EdTech platform has data on **5,200 students** and finds that single models g
 ```python
 X = df.drop(columns=['student_id','course_start_date','completion_status','final_score'])
 ```
+<img width="2200" height="800" alt="target_distribution" src="https://github.com/user-attachments/assets/02339990-56d8-487f-91e1-b6a7a253124e" />
 
 <img width="2000" height="1400" alt="correlation" src="https://github.com/user-attachments/assets/13f5f469-e887-4a18-915d-fed13896016a" />
 
