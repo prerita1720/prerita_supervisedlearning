@@ -93,8 +93,10 @@ X = df.drop(columns=['student_id','course_start_date','completion_status','final
 ---
 
 ## 📦 Part C: Bagging
+<img width="1200" height="300" alt="part_d" src="https://github.com/user-attachments/assets/ed50db68-3a6e-47fb-8b43-6763d8d92dc2" />
 
-<img src="images/part_c.svg" width="100%"/>
+<img width="1200" height="300" alt="part_c" src="https://github.com/user-attachments/assets/9b9517b4-a059-4b9c-b661-e95202d5a5a5" />
+
 
 | Model | Accuracy | ROC-AUC | RMSE | R² |
 |---|---|---|---|---|
