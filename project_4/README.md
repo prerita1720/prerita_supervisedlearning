@@ -60,7 +60,8 @@ flowchart LR
 
 ## 📸 GALLERY
 
-![Classes](screenshots/01_class_distribution.png)
+[Class distribution]<img width="704" height="528" alt="01_class_distribution" src="https://github.com/user-attachments/assets/a3d40ca9-f80e-4f2f-b661-2b69bcead50e" />
+
 ![Correlation](screenshots/02_correlation.png)
 ![Features](screenshots/03_feature_distributions.png)
 ![KNN](screenshots/04_knn_k_vs_f1.png)
