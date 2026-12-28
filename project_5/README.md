@@ -1,6 +1,6 @@
 # 🎓 Smart Outcome Predictor
 
-<img width="1500" height="600" alt="banner" src="https://github.com/user-attachments/assets/8704d72a-ed55-4a23-bf17-78e45f186031" />
+<img width="1500" height="500" alt="banner" src="https://github.com/user-attachments/assets/8704d72a-ed55-4a23-bf17-78e45f186031" />
 
 
 ---
@@ -183,4 +183,4 @@ Students with a low completion probability can be contacted early. Quiz score, a
 
 ## 🙏 Thank You
 
-Thank you for exploring this project. ⭐ If you found it helpful, please star the repository.
+Thank you for exploring this project. 
