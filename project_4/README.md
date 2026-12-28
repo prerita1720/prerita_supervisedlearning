@@ -65,7 +65,10 @@ flowchart LR
 <br><b>Model Comparison</b></td><td align="center" width="50%"><img width="1980" height="385" alt="08_confusion_matrices" src="https://github.com/user-attachments/assets/7d3a0b5a-7c59-4c8f-abdf-01f801d514ee" />
 <br><b>Confusion Matrices</b></td></tr> </table> <details> <summary><b>➕ Aur charts dekho</b></summary> <br> <table> <tr><td align="center" width="50%"><img width="1210" height="770" alt="03_feature_distributions" src="https://github.com/user-attachments/assets/d1c12014-ad64-4452-bf8a-201ace0c9fb7" />
 <br><b>Features</b></td><td align="center" width="50%"><img width="990" height="550" alt="04_knn_k_vs_f1" src="https://github.com/user-attachments/assets/aa83e9c9-de53-4c42-a9af-9e1c27ca9095" />
-<br><b>KNN: K vs F1</b></td></tr> <tr><td align="center" width="50%"><img src="screenshots/05_svm_weights.png" width="100%"><br><b>SVM Weights</b></td><td align="center" width="50%"><img src="screenshots/06_svm_margin.png" width="100%"><br><b>SVM Margin</b></td></tr> <tr><td align="center" colspan="2"><img src="screenshots/09_precision_recall.png" width="50%"><br><b>Precision and Recall</b></td></tr> </table> </details>
+<br><b>KNN: K vs F1</b></td></tr> <tr><td align="center" width="50%"><img width="1430" height="550" alt="06_svm_margin" src="https://github.com/user-attachments/assets/72e1be24-dd70-4ca0-8abb-a87714a596f2" />
+<br><b>SVM Weights</b></td><td align="center" width="50%"><img width="880" height="550" alt="05_svm_weights" src="https://github.com/user-attachments/assets/c72ff6af-b16d-49f6-8830-eb5ba3a91596" />
+<br><b>SVM Margin</b></td></tr> <tr><td align="center" colspan="2"><img width="770" height="550" alt="09_precision_recall" src="https://github.com/user-attachments/assets/e30d5298-2b0c-4a54-8057-5bdcf1f60bee" />
+<br><b>Precision and Recall</b></td></tr> </table> </details>
 
 
 ## ⚙️ OPEN THE OFFICE
