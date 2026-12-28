@@ -86,7 +86,8 @@ An EdTech platform has data on **5,200 students** and finds that single models g
 X = df.drop(columns=['student_id','course_start_date','completion_status','final_score'])
 ```
 
-<img src="images/correlation.png" width="100%"/>
+<img width="2000" height="1400" alt="correlation" src="https://github.com/user-attachments/assets/13f5f469-e887-4a18-915d-fed13896016a" />
+
 
 🎯 **Insight:** Missing study time, quiz score and attendance are filled with the training median. Numbers are scaled, categories one-hot encoded, and the data is split 80/20. Neither target is used as a feature, which prevents leakage.
 
@@ -115,7 +116,8 @@ X = df.drop(columns=['student_id','course_start_date','completion_status','final
 | Gradient Boosting | 0.738 | 0.788 | 9.81 | 0.485 |
 | XGBoost | 0.736 | 0.786 | 9.80 | 0.486 |
 
-<img src="images/adaboost_stages.png" width="100%"/>
+<img width="2200" height="800" alt="adaboost_stages" src="https://github.com/user-attachments/assets/a0695382-3323-4883-8904-ece33f6f1796" />
+
 
 🎯 **Insight:** Gradient Boosting and XGBoost are very close. AdaBoost is weakest of the three for regression.
 
@@ -140,9 +142,11 @@ X = df.drop(columns=['student_id','course_start_date','completion_status','final
 <img width="1200" height="300" alt="part_f" src="https://github.com/user-attachments/assets/a1575935-62f4-4e1b-9b31-c577a22b335a" />
 
 
-<img src="images/model_comparison.png" width="100%"/>
+<img width="2600" height="1000" alt="model_comparison" src="https://github.com/user-attachments/assets/2ca59d31-3ec3-4d93-861f-59a6f19b16c2" />
 
-<img src="images/roc_confusion.png" width="100%"/>
+
+<img width="2200" height="900" alt="roc_confusion" src="https://github.com/user-attachments/assets/9a53f360-f567-4b01-b4f3-d1baefc858c6" />
+
 
 🏆 **Best ensemble for both tasks: Stacking.** Logistic and Ridge Regression perform about the same, which suggests the patterns are mostly linear.
 
