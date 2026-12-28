@@ -96,4 +96,4 @@ Notebook: `jupyter notebook Message_Intelligence.ipynb`
 ---
 
 <h2 align="center">👨‍💻 Made with ❤️ by Prerita Morashiya</h2>
-<p align="center"><a href="https://github.com/mayurofficial-tech">github.com/mayurofficial-tech</a></p>
+<p align="center"><a href=https://github.com/prerita1720</a></p>
