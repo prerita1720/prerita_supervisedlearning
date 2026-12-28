@@ -59,18 +59,8 @@ flowchart LR
 > ⚠️ This dataset separates very cleanly, so real-world performance will be lower.
 
 ## 📸 GALLERY
+<table> <tr><td align="center" width="50%"><img src="screenshots/01_class_distribution.png" width="100%"><br><b>Class Distribution</b></td><td align="center" width="50%"><img src="screenshots/02_correlation.png" width="100%"><br><b>Correlation</b></td></tr> <tr><td align="center" width="50%"><img src="screenshots/07_model_comparison.png" width="100%"><br><b>Model Comparison</b></td><td align="center" width="50%"><img src="screenshots/08_confusion_matrices.png" width="100%"><br><b>Confusion Matrices</b></td></tr> </table> <details> <summary><b>➕ Aur charts dekho</b></summary> <br> <table> <tr><td align="center" width="50%"><img src="screenshots/03_feature_distributions.png" width="100%"><br><b>Features</b></td><td align="center" width="50%"><img src="screenshots/04_knn_k_vs_f1.png" width="100%"><br><b>KNN: K vs F1</b></td></tr> <tr><td align="center" width="50%"><img src="screenshots/05_svm_weights.png" width="100%"><br><b>SVM Weights</b></td><td align="center" width="50%"><img src="screenshots/06_svm_margin.png" width="100%"><br><b>SVM Margin</b></td></tr> <tr><td align="center" colspan="2"><img src="screenshots/09_precision_recall.png" width="50%"><br><b>Precision and Recall</b></td></tr> </table> </details>
 
-[Class distribution]<img width="704" height="528" alt="01_class_distribution" src="https://github.com/user-attachments/assets/a3d40ca9-f80e-4f2f-b661-2b69bcead50e" />
-
-![Correlation]<img width="1210" height="880" alt="02_correlation" src="https://github.com/user-attachments/assets/5128ecd3-a4f5-4c8c-9971-a1a903af0411" />
-
-![Features](screenshots/03_feature_distributions.png)
-![KNN](screenshots/04_knn_k_vs_f1.png)
-![SVM weights](screenshots/05_svm_weights.png)
-![SVM margin](screenshots/06_svm_margin.png)
-![Comparison](screenshots/07_model_comparison.png)
-![Confusion matrices](screenshots/08_confusion_matrices.png)
-![Precision and recall](screenshots/09_precision_recall.png)
 
 ## ⚙️ OPEN THE OFFICE
 
