@@ -1,0 +1,179 @@
+# 🎓 Smart Outcome Predictor
+
+<img src="images/banner_main.svg" width="100%"/>
+
+---
+
+This project applies **ensemble learning** (bagging, boosting, voting and stacking) to data from an online learning platform, to predict both **course completion** and **final score**.
+
+---
+
+## 📄 Problem Statement
+
+<table><tr><td>
+
+An EdTech platform has data on **5,200 students** and finds that single models give unstable results. It needs a predictor for:
+
+**1. Classification:** will the student complete the course? (`completion_status`: 1 = yes, 0 = no)
+
+**2. Regression:** what will the final score be? (`final_score`, 35.2 to 100.0)
+
+</td></tr></table>
+
+---
+
+## 📂 Project Files
+
+| 📄 File / Folder | 📌 Description |
+|---|---|
+| 📓 `Smart_Outcome_Predictor.ipynb` | Main notebook (Parts A to G) |
+| 🖥️ `app.py` | Streamlit web app |
+| 📊 `student_data.xlsx` | Student dataset |
+| 📂 `images/` | Graphs and banners |
+| 📘 `Theory_Concepts.pdf` | Theory and conclusions |
+| 📋 `requirements.txt` | Libraries |
+
+---
+
+## 🛠 Tools Used
+
+<img src="https://img.shields.io/badge/Python-2563EB?style=for-the-badge&logoColor=white&logo=python"/>
+<img src="https://img.shields.io/badge/Jupyter-1E40AF?style=for-the-badge&logoColor=white&logo=jupyter"/>
+<img src="https://img.shields.io/badge/Pandas-3B82F6?style=for-the-badge&logoColor=white&logo=pandas"/>
+<img src="https://img.shields.io/badge/NumPy-1D4ED8?style=for-the-badge&logoColor=white&logo=numpy"/>
+<img src="https://img.shields.io/badge/scikit--learn-0284C7?style=for-the-badge&logoColor=white&logo=scikitlearn"/>
+<img src="https://img.shields.io/badge/Matplotlib-0369A1?style=for-the-badge&logoColor=white"/>
+<img src="https://img.shields.io/badge/XGBoost-1E3A8A?style=for-the-badge&logoColor=white"/>
+<img src="https://img.shields.io/badge/Streamlit-0EA5E9?style=for-the-badge&logoColor=white&logo=streamlit"/>
+<img src="https://img.shields.io/badge/Bagging-075985?style=for-the-badge&logoColor=white"/>
+<img src="https://img.shields.io/badge/Boosting-60A5FA?style=for-the-badge&logoColor=white"/>
+<img src="https://img.shields.io/badge/Voting-2563EB?style=for-the-badge&logoColor=white"/>
+<img src="https://img.shields.io/badge/Stacking-1D4ED8?style=for-the-badge&logoColor=white"/>
+
+---
+
+## 🎬 Project Demo
+
+<a href="PASTE_VIDEO_URL"><img src="https://img.shields.io/badge/WATCH%20DEMO-VIDEO-1D4ED8?style=for-the-badge&logoColor=white&logo=googledrive"/></a>
+<a href="https://preritasupervisedlearning-d37cusmcjab6eapchpacmq.streamlit.app"><img src="https://img.shields.io/badge/LIVE%20APP-STREAMLIT-0EA5E9?style=for-the-badge&logoColor=white&logo=streamlit"/></a>
+
+---
+
+## 🧬 Dataset Structure
+
+| Field | Description | Role |
+|---|---|---|
+| `student_id` | Unique ID | Dropped |
+| `age`, `country_region`, `education_background` | Student profile | Feature |
+| `device_type` | Device used | Feature |
+| `course_level`, `course_category` | Course details | Feature |
+| `course_start_date` | Start date | Dropped |
+| `week_of_year` | Start week | Feature |
+| `sessions`, `time_spent_hours`, `videos_watched` | Engagement | Feature |
+| `quiz_attempts`, `assignments_submitted`, `forum_posts` | Activity | Feature |
+| `avg_quiz_score`, `attendance_rate` | Performance | Feature |
+| `completion_status` | 37.5% completed | 🎯 Classification target |
+| `final_score` | Mean 74.8 | 🎯 Regression target |
+
+---
+
+## 🧪 Part B: Dataset Understanding & Preparation
+
+<img src="images/part_b.svg" width="100%"/>
+
+```python
+X = df.drop(columns=['student_id','course_start_date','completion_status','final_score'])
+```
+
+<img src="images/correlation.png" width="100%"/>
+
+🎯 **Insight:** Missing study time, quiz score and attendance are filled with the training median. Numbers are scaled, categories one-hot encoded, and the data is split 80/20. Neither target is used as a feature, which prevents leakage.
+
+---
+
+## 📦 Part C: Bagging
+
+<img src="images/part_c.svg" width="100%"/>
+
+| Model | Accuracy | ROC-AUC | RMSE | R² |
+|---|---|---|---|---|
+| Decision Tree | 0.630 | 0.609 | 14.28 | -0.092 |
+| **Bagging** | **0.718** | **0.767** | **9.96** | **0.469** |
+
+🎯 **Insight:** Averaging 200 trees reduces the overfitting of a single tree.
+
+---
+
+## ⚡ Part D: Boosting
+
+<img src="images/part_d.svg" width="100%"/>
+
+| Model | Accuracy | ROC-AUC | RMSE | R² |
+|---|---|---|---|---|
+| AdaBoost | 0.730 | 0.787 | 10.23 | 0.440 |
+| Gradient Boosting | 0.738 | 0.788 | 9.81 | 0.485 |
+| XGBoost | 0.736 | 0.786 | 9.80 | 0.486 |
+
+<img src="images/adaboost_stages.png" width="100%"/>
+
+🎯 **Insight:** Gradient Boosting and XGBoost are very close. AdaBoost is weakest of the three for regression.
+
+---
+
+## 🗳️ Part E: Voting & Stacking
+
+<img src="images/part_e.svg" width="100%"/>
+
+| Model | Accuracy | ROC-AUC |
+|---|---|---|
+| Hard Voting | 0.734 | n/a |
+| Soft Voting | 0.731 | 0.786 |
+| **Stacking** | **0.744** | **0.793** |
+
+🎯 **Insight:** Stacking learns how much to trust each model. For regression it gives RMSE 9.74 and R² 0.492.
+
+---
+
+## 📊 Part F: Evaluation & Comparison
+
+<img src="images/part_f.svg" width="100%"/>
+
+<img src="images/model_comparison.png" width="100%"/>
+
+<img src="images/roc_confusion.png" width="100%"/>
+
+🏆 **Best ensemble for both tasks: Stacking.** Logistic and Ridge Regression perform about the same, which suggests the patterns are mostly linear.
+
+---
+
+## 📂 Project Workflow
+
+1. Theory → Data understanding → Preprocessing
+2. Train/test split → Bagging → Boosting
+3. Voting and stacking → Evaluation → Streamlit app
+
+---
+
+## ⚙️ Installation & Setup
+
+```bash
+git clone https://github.com/prerita1720/prerita_supervisedlearning.git
+cd prerita_supervisedlearning/project_5
+python -m venv venv                 # Python 3.12+
+venv\Scripts\activate               # macOS/Linux: source venv/bin/activate
+pip install -r requirements-dev.txt
+jupyter notebook Smart_Outcome_Predictor.ipynb
+streamlit run app.py
+```
+
+---
+
+## 💼 Business Interpretation
+
+Students with a low completion probability can be contacted early. Quiz score, attendance and activity are the strongest signals (correlation, not proof of cause).
+
+---
+
+## 🙏 Thank You
+
+Thank you for exploring this project. ⭐ If you found it helpful, please star the repository.
