@@ -2,7 +2,7 @@
 </p>
 <p align="center">
   <a href="https://message-intelligence-system-by-master.streamlit.app"><b>🚀 OPEN THE LIVE APP</b></a> ·
-  <a href="https://drive.google.com/file/d/1nS4-JRpopKFmcWSF5RanofXykTJKVV1x/view?usp=drive_link"><b>🎥 WATCH THE PROJECT VIDEO</b></a>
+  <a href=<b>🎥 WATCH THE PROJECT VIDEO</b></a>
 </p>
 <p align="center">
   <img src="https://img.shields.io/badge/Python-3776AB?style=for-the-badge&logo=python&logoColor=white"/>
