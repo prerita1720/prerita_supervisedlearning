@@ -84,11 +84,13 @@ A PropTech startup wants an automatic estimate of what a house should sell for, 
 
 ### SHAP summary (XGBoost)
 
-<p align="center"><img src="images/shap_beeswarm.png" width="550" alt="SHAP summary (XGBoost)"></p>
+<img width="707" height="465" alt="xgb_importance" src="https://github.com/user-attachments/assets/b615df3d-80e1-4c41-be48-8be72f6528c0" />
+
 
 ### Residual analysis
 
-<p align="center"><img src="images/residuals.png" width="800" alt="Residual analysis"></p>
+<p align="center"><img width="1347" height="346" alt="residuals" src="https://github.com/user-attachments/assets/cede6066-17ea-42c8-b907-3bcddf94ceb5" />
+</p>
 
 <img src="assets/divider.svg" width="100%" alt="">
 
