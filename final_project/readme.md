@@ -2,7 +2,7 @@
 
 
 <p align="center">
-  <img src="https://img.shields.io/badge/Python-1B4F8A?style=for-the-badge" alt="Python">
+  <img width="947" height="306" alt="target_log" src="https://github.com/user-attachments/assets/906779c8-62c8-480e-8bb6-505e9ce53d04" />
   <img src="https://img.shields.io/badge/scikit--learn-FFB066?style=for-the-badge" alt="scikit--learn">
   <img src="https://img.shields.io/badge/XGBoost-1B4F8A?style=for-the-badge" alt="XGBoost">
   <img src="https://img.shields.io/badge/pandas-FFB066?style=for-the-badge" alt="pandas">
