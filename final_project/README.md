@@ -1,8 +1,7 @@
-
+<img src="assets/banner.svg" width="100%" alt="House Price Prediction — Regression with Supervised Learning">
 
 <p align="center">
-  <img src="https://img.shields.io/badge/Python-1B4F8A?style=for-the-ba<img width="1200" height="360" alt="2banner" src="https://github.com/user-attachments/assets/be6c5226-c86e-4e99-8fe7-87a1813ae924" />
-dge" alt="Python">
+  <img src="https://img.shields.io/badge/Python-1B4F8A?style=for-the-badge" alt="Python">
   <img src="https://img.shields.io/badge/scikit--learn-FFB066?style=for-the-badge" alt="scikit--learn">
   <img src="https://img.shields.io/badge/XGBoost-1B4F8A?style=for-the-badge" alt="XGBoost">
   <img src="https://img.shields.io/badge/pandas-FFB066?style=for-the-badge" alt="pandas">
@@ -71,15 +70,25 @@ A PropTech startup wants an automatic estimate of what a house should sell for, 
 
 ## 📸 Screenshots
 
-| Target after log transform | Best model fit |
-|:---:|:---:|
-| <img src="images/target_log.png" width="100%"> | <img src="images/best_model_fit.png" width="100%"> |
-| **Correlation heatmap** | **SHAP summary (XGBoost)** |
-| <img src="images/heatmap.png" width="100%"> | <img src="images/shap_beeswarm.png" width="100%"> |
+### Target after log transform
 
-**Residual analysis**
+<p align="center"><img src="images/target_log.png" width="750" alt="Target after log transform"></p>
 
-<img src="images/residuals.png" width="100%">
+### Best model fit
+
+<p align="center"><img src="images/best_model_fit.png" width="420" alt="Best model fit"></p>
+
+### Correlation heatmap
+
+<p align="center"><img src="images/heatmap.png" width="620" alt="Correlation heatmap"></p>
+
+### SHAP summary (XGBoost)
+
+<p align="center"><img src="images/shap_beeswarm.png" width="550" alt="SHAP summary (XGBoost)"></p>
+
+### Residual analysis
+
+<p align="center"><img src="images/residuals.png" width="800" alt="Residual analysis"></p>
 
 <img src="assets/divider.svg" width="100%" alt="">
 
@@ -128,3 +137,5 @@ python predict.py
 - Try combining Ridge, Lasso and XGBoost.
 
 <p align="center"><b>Made by Prerita</b></p>
+
+
