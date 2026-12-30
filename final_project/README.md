@@ -9,7 +9,7 @@
 </p>
 
 <p align="center">
-  <a href="PASTE_YOUR_VIDEO_LINK_HERE"><b>🎬 Watch my project video</b></a>
+  <a href=https://drive.google.com/file/d/1-mMdIpoiVz4TPRE_8pRvFC6jwz1wcYME/view?usp=sharing><b>🎬 Watch my project video</b></a>
 </p>
 
 <img src="assets/divider.svg" width="100%" alt="">
