@@ -1,5 +1,5 @@
 <img width="1200" height="360" alt="2banner" src="https://github.com/user-attachments/assets/a295d9a1-6542-4e7c-a500-209d7776e0af" />
-alt="House Price Prediction — Regression with Supervised Learning">
+
 
 <p align="center">
   <img src="https://img.shields.io/badge/Python-1B4F8A?style=for-the-badge" alt="Python">
