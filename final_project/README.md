@@ -1,4 +1,4 @@
-<img src="assets/banner.svg" width="100%" alt="House Price Prediction — Regression with Supervised Learning">
+<img width="1200" height="360" alt="2banner" src="https://github.com/user-attachments/assets/de65fddf-85e1-4613-8819-ba2812f0aedb" />
 
 <p align="center">
   <img src="https://img.shields.io/badge/Python-1B4F8A?style=for-the-badge" alt="Python">
@@ -72,15 +72,15 @@ A PropTech startup wants an automatic estimate of what a house should sell for, 
 
 ### Target after log transform
 
-<p align="center"><img src="images/target_log.png" width="750" alt="Target after log transform"></p>
+<img width="947" height="306" alt="target_log" src="https://github.com/user-attachments/assets/99d8180c-eac6-4cc6-84b0-c09efaa0d2df" />
 
 ### Best model fit
 
-<p align="center"><img src="images/best_model_fit.png" width="420" alt="Best model fit"></p>
+<img width="467" height="466" alt="best_model_fit" src="https://github.com/user-attachments/assets/0ad784cf-76ee-4fe6-b095-1b3252c15e09" />
 
 ### Correlation heatmap
 
-<p align="center"><img src="images/heatmap.png" width="620" alt="Correlation heatmap"></p>
+<img width="878" height="707" alt="heatmap" src="https://github.com/user-attachments/assets/6dc6be62-8db1-45fc-a5ef-cd9f024b6609" />
 
 ### SHAP summary (XGBoost)
 
