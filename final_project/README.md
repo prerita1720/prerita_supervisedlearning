@@ -41,7 +41,8 @@ A PropTech startup wants an automatic estimate of what a house should sell for, 
 
 ## 🏆 Model comparison
 
-<img src="assets/model_scores.svg" width="100%" alt="Cross-validation RMSE by model. Ridge is lowest at 22,172 dollars.">
+<img width="1200" height="430" alt="model_scores" src="https://github.com/user-attachments/assets/9a4a2f41-a80f-4b59-b311-56245f597fa9" />
+
 
 | Model | Test RMSE | Test MAE | R² | 5-fold CV RMSE |
 |---|---:|---:|---:|---:|
