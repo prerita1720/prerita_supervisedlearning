@@ -2,7 +2,7 @@
 
 
 <p align="center">
-  <img width="947" height="306" alt="target_log" src="https://github.com/user-attachments/assets/906779c8-62c8-480e-8bb6-505e9ce53d04" />
+  
   <img src="https://img.shields.io/badge/scikit--learn-FFB066?style=for-the-badge" alt="scikit--learn">
   <img src="https://img.shields.io/badge/XGBoost-1B4F8A?style=for-the-badge" alt="XGBoost">
   <img src="https://img.shields.io/badge/pandas-FFB066?style=for-the-badge" alt="pandas">
@@ -73,7 +73,9 @@ A PropTech startup wants an automatic estimate of what a house should sell for, 
 
 | Target after log transform | Best model fit |
 |:---:|:---:|
-| <img src="images/target_log.png" width="100%"> | <img src="images/best_model_fit.png" width="100%"> |
+|<img width="947" height="306" alt="target_log" src="https://github.com/user-attachments/assets/368e259b-2ce4-4721-8c14-034e88ecb6a1" />
+ | <img width="467" height="466" alt="best_model_fit" src="https://github.com/user-attachments/assets/6e2fa5d0-cbc7-4226-910f-b6716dc926f1" />
+
 | **Correlation heatmap** | **SHAP summary (XGBoost)** |
 | <img src="images/heatmap.png" width="100%"> | <img src="images/shap_beeswarm.png" width="100%"> |
 
