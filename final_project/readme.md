@@ -126,6 +126,7 @@ python predict.py
 - Train on Indian property data, because this model only knows US house prices.
 - Show a price range, since errors are larger for expensive houses.
 - Try combining Ridge, Lasso and XGBoost.
+<img width="1200" height="28" alt="divider" src="https://github.com/user-attachments/assets/4991a393-7434-4a45-85a4-a9fdd07b21db" />
 
 <p align="center"><b>Made by Prerita</b></p>
 
