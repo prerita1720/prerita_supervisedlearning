@@ -1,7 +1,8 @@
-<img src="assets/banner.svg" width="100%" alt="House Price Prediction — Regression with Supervised Learning">
+
 
 <p align="center">
-  <img src="https://img.shields.io/badge/Python-1B4F8A?style=for-the-badge" alt="Python">
+  <img src="https://img.shields.io/badge/Python-1B4F8A?style=for-the-ba<img width="1200" height="360" alt="2banner" src="https://github.com/user-attachments/assets/be6c5226-c86e-4e99-8fe7-87a1813ae924" />
+dge" alt="Python">
   <img src="https://img.shields.io/badge/scikit--learn-FFB066?style=for-the-badge" alt="scikit--learn">
   <img src="https://img.shields.io/badge/XGBoost-1B4F8A?style=for-the-badge" alt="XGBoost">
   <img src="https://img.shields.io/badge/pandas-FFB066?style=for-the-badge" alt="pandas">
